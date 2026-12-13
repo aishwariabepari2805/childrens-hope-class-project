@@ -31,7 +31,7 @@ body {
 }
 .carousel {
     width: 95%;
-    margin: 40px auto;
+    margin: 50px auto;
     border-radius: 15px;
     overflow: hidden;
 }
@@ -41,7 +41,7 @@ body {
     height: 300px;
     object-fit: cover;
     display: block;
-    margin: auto;
+    margin: 50px;
     border-radius:15px !important;
     border: 3px solid white;
     box-shadow: 0 4px 10px rgba(0,0,0,0.25);
@@ -50,6 +50,19 @@ body {
     background-color:#f4a261;
     padding: 50px;
     border-radius: 20px;
+}
+.why-choose-section{
+    background:#FFF3E6;
+    padding:70px 0;
+}
+
+.why-choose-section .card{
+    transition:0.3s;
+    border-radius:12px;
+}
+
+.why-choose-section .card:hover{
+    transform:translateY(-8px);
 }
 .custom-width{
     width: 95%;
@@ -319,4 +332,202 @@ body {
 
 .navbar .nav-link:hover{
     color: #DE8A2A !important;
+}
+.values-section{
+    padding:90px 0;
+    background: #EAF4FF;
+    margin-bottom: 50px;
+}
+
+.values-section img{
+    border-radius:15px;
+    transition:.4s;
+}
+
+.values-section img:hover{
+    transform:scale(1.03);
+}
+
+.values-section h2{
+    color:#0b3c6f;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.values-section p{
+    line-height:1.8;
+    margin-bottom:25px;
+}
+.contact-banner{
+    position:relative;
+    height:350px;
+    overflow:hidden;
+    margin-top: 15px;
+}
+
+.contact-banner img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position: center;
+    filter:brightness(70%);
+}
+
+.banner-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:white;
+    text-align:center;
+}
+
+.banner-text h1{
+    font-size:48px;
+    font-weight:700;
+}
+.impact-banner img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+}
+.impact-banner {
+  position: relative;
+  margin-top: 20px;
+  height: 350px;
+  overflow: hidden;
+}
+
+.impact-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(75%);
+}
+
+.impact-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  width: 80%;
+}
+
+.impact-overlay h1 {
+  font-size: 42px;
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.impact-overlay p {
+  font-size: 18px;
+  margin-top: 10px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+.where-we-work {
+  background-color: #f8f9fa;
+}
+
+.work-card {
+  padding: 35px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  height: 100%;
+  transition: 0.3s;
+}
+
+/* Card colours */
+.work-card:first-child {
+  background-color: #fff4e6;
+}
+
+.work-card:nth-child(2) {
+  background-color: #eaf3ff;
+}
+
+/* Hover effect */
+.work-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Icons */
+.icon-box {
+  margin-bottom: 20px;
+}
+
+.icon-box i {
+  font-size: 55px;
+  color: #f58220;
+}
+
+.icon-box img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Headings */
+.work-card h3 {
+  color: #0b2d5c;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* Paragraph */
+.work-card p {
+  color: #555;
+  line-height: 1.7;
+}
+/* Impact Stories */
+
+.impact-stories{
+    background:#fff;
+}
+
+.story-section{
+    margin-bottom:80px;
+}
+
+.story-section img{
+    width:100%;
+    border-radius:15px;
+}
+
+.story-title{
+    color:#0b2d5c;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.story-section p{
+    color:#555;
+    line-height:1.8;
+}
+
+.extra-text{
+    display:none;
+}
+
+.read-btn{
+    margin-top:10px;
+    border-radius:30px;
+    padding:10px 22px;
+    font-weight:600;
+}
+
+.read-btn:hover{
+    transform:translateY(-2px);
+    transition:.3s;
+}
+.story-section img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:15px;
 }
